@@ -1,4 +1,4 @@
 # apnacollege-demo
 This is my first Git Repository.
 <br>
-Author - Ankit Nayak
+Author - Ankit Nayak (G.C.E Keonjhar)
